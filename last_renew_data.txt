@@ -1,4 +1,26 @@
 Server ID: Unknown
 Renew status: Failed
-Last renewal time: 2026-12-09 10:38:30
-Error: An error occurred: Unable to login to dashboard
+Last renewal time: 2026-12-10 13:54:44
+Error: An error occurred: Message: session not created: This version of ChromeDriver only supports Chrome version 158
+Current browser version is 160.0.8195.19 with binary path C:\Users\runneradmin\.cache\selenium\chrome\win64\160.0.8195.19\chrome.exe
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7bb860f05+4705]
+	chromedriver!(No symbol) [0x7ff7bb761db0]
+	chromedriver!(No symbol) [0x7ff7bb5e3433]
+	chromedriver!GetHandleVerifier [0x7ff7bbe19936+5bd136]
+	chromedriver!GetHandleVerifier [0x7ff7bbe18a1e+5bc21e]
+	chromedriver!(No symbol) [0x7ff7bb5f85f6]
+	chromedriver!GetHandleVerifier [0x7ff7bbe1401f+5b781f]
+	chromedriver!GetHandleVerifier [0x7ff7bbe4431e+5e7b1e]
+	chromedriver!(No symbol) [0x7ff7bb5fbea1]
+	chromedriver!(No symbol) [0x7ff7bb5fd1d3]
+	chromedriver!GetHandleVerifier [0x7ff7bbd00f4f+4a474f]
+	chromedriver!GetHandleVerifier [0x7ff7bbd27678+4cae78]
+	chromedriver!GetHandleVerifier [0x7ff7bbd1af68+4be768]
+	chromedriver!GetHandleVerifier [0x7ff7bb97e62e+121e2e]
+	chromedriver!(No symbol) [0x7ff7bb7716f3]
+	chromedriver!(No symbol) [0x7ff7bb76c304]
+	chromedriver!(No symbol) [0x7ff7bb76c494]
+	chromedriver!(No symbol) [0x7ff7bb75509c]
+	KERNEL32!BaseThreadInitThunk [0x7ff811a0dd37+17]
+	ntdll!RtlUserThreadStart [0x7ff812dbf2bc+2c]
